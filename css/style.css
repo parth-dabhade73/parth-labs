@@ -1,0 +1,80 @@
+:root { --green: #0b5d4b; --mint: #d9f2e6; --ink: #10231f; --sun: #ffb347; }
+
+html { scroll-behavior: smooth; }
+body { font-family: "Plus Jakarta Sans", sans-serif; color: var(--ink); background: #fbfdfb; }
+section[id] { scroll-margin-top: 70px; }
+
+/* navbar */
+.navbar { padding: 18px 0; background: rgba(251,253,251,.92); backdrop-filter: blur(8px); transition: padding .3s, box-shadow .3s; }
+.navbar.scrolled { padding: 8px 0; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+.navbar-brand { font-weight: 800; color: var(--green) !important; letter-spacing: -.02em; }
+.nav-link { position: relative; font-weight: 500; }
+.nav-link::after {
+  content: ""; position: absolute; left: 8px; right: 8px; bottom: 2px; height: 2px;
+  background: var(--green); transform: scaleX(0); transform-origin: left; transition: transform .3s;
+}
+.nav-link:hover::after { transform: scaleX(1); }
+
+/* buttons */
+.btn-brand {
+  background: var(--green); color: #fff; border-radius: 50px; padding: 11px 26px; font-weight: 600;
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+.btn-brand:hover { background: #08463a; color: #fff; transform: translateY(-2px); box-shadow: 0 10px 20px -8px rgba(11,93,75,.6); }
+.btn-sm.btn-brand { padding: 7px 18px; }
+
+/* hero */
+.hero { padding: 150px 0 70px; background: radial-gradient(circle at 85% 15%, var(--mint), transparent 55%); }
+.hero h1 { font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.1rem); line-height: 1.05; letter-spacing: -.03em; margin-bottom: 18px; }
+.tag { font-size: 13px; font-weight: 600; color: var(--green); margin-bottom: 14px; }
+
+.rise { opacity: 0; transform: translateY(28px); animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+.d1 { animation-delay: .05s; } .d2 { animation-delay: .2s; } .d3 { animation-delay: .35s; } .d4 { animation-delay: .5s; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+
+/* floating capsules (pure CSS) */
+.stage { position: relative; height: 380px; }
+.cap {
+  position: absolute; border-radius: 60px; box-shadow: 0 20px 30px -14px rgba(0,0,0,.4);
+  background: linear-gradient(90deg, var(--green) 50%, var(--sun) 50%);
+  transform: rotate(var(--r)); animation: float 6s ease-in-out infinite;
+}
+.c1 { --r: -24deg; width: 170px; height: 62px; top: 40px; left: 10%; }
+.c2 { --r: 32deg; width: 210px; height: 76px; top: 150px; right: 6%; animation-delay: -2s; }
+.c3 { --r: -68deg; width: 140px; height: 52px; bottom: 20px; left: 22%; animation-delay: -4s; }
+.round { position: absolute; border-radius: 50%; background: #fff; border: 3px solid var(--green); box-shadow: 0 14px 24px -12px rgba(0,0,0,.35); animation: float 7s ease-in-out infinite; }
+.r1 { width: 74px; height: 74px; top: 20px; right: 22%; animation-delay: -1s; }
+.r2 { width: 52px; height: 52px; bottom: 60px; right: 12%; animation-delay: -3s; }
+@keyframes float { 50% { transform: rotate(var(--r, 0deg)) translateY(-16px); } }
+
+/* scroll reveal */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+/* stats */
+.stat b { font-size: 2.6rem; font-weight: 800; color: var(--green); }
+.stat p { color: #5c6f68; margin: 0; }
+
+/* products */
+.filters button {
+  border: 1px solid #cfe3d9; background: #fff; border-radius: 50px; padding: 6px 18px; margin: 0 6px 8px 0;
+  font-weight: 500; transition: background .25s, color .25s, transform .2s;
+}
+.filters button:hover { transform: translateY(-2px); }
+.filters button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.pcard { background: #fff; border: 1px solid #e1ece6; border-radius: 18px; padding: 24px; height: 100%; transition: transform .3s, box-shadow .3s; }
+.pcard:hover { transform: translateY(-6px); box-shadow: 0 18px 30px -18px rgba(0,0,0,.35); }
+.ico { width: 48px; height: 48px; border-radius: 14px; margin-bottom: 16px; transition: transform .3s; }
+.pcard:hover .ico { transform: rotate(-8deg) scale(1.1); }
+
+/* why + form */
+.why { background: var(--ink); color: #fff; }
+.why p { color: #b9cbc4; margin: 0; }
+.form-control { transition: border-color .2s, box-shadow .2s; }
+.form-control:focus { border-color: var(--green); box-shadow: 0 0 0 .2rem rgba(11,93,75,.18); }
+
+@media (max-width: 575px) { .stage { height: 300px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .rise, .reveal { opacity: 1; transform: none; }
+}

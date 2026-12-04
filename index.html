@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parth Labs | Pharmaceutical company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Parth Labs</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#range">Our range</a></li>
+        <li class="nav-item"><a class="nav-link" href="#why">Why us</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-brand btn-sm" href="#contact">Get in touch</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- hero -->
+<header class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="rise d1 tag">WHO-GMP certified manufacturer</p>
+        <h1 class="rise d2">Medicines you can trust, made in Gujarat.</h1>
+        <p class="rise d3 lead text-muted">We make tablets, syrups and supplements for hospitals and distributors across India.</p>
+        <div class="rise d4">
+          <a href="#range" class="btn btn-brand me-2">See our range</a>
+          <a href="#contact" class="btn btn-link text-dark fw-semibold">Talk to sales</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="stage rise d3" aria-hidden="true">
+          <span class="cap c1"></span>
+          <span class="cap c2"></span>
+          <span class="cap c3"></span>
+          <span class="round r1"></span>
+          <span class="round r2"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- numbers -->
+<section class="py-5">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3 reveal stat"><b data-target="250" data-suffix="+">0</b><p>Products</p></div>
+      <div class="col-6 col-md-3 reveal stat"><b data-target="18" data-suffix="">0</b><p>Years in business</p></div>
+      <div class="col-6 col-md-3 reveal stat"><b data-target="1200" data-suffix="+">0</b><p>Distributors</p></div>
+      <div class="col-6 col-md-3 reveal stat"><b data-target="12" data-suffix="">0</b><p>States served</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- products -->
+<section class="py-5" id="range">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Our range</h2>
+    <div class="filters mb-4">
+      <button class="on" data-c="all">All</button>
+      <button data-c="tablets">Tablets</button>
+      <button data-c="syrups">Syrups</button>
+      <button data-c="supplements">Supplements</button>
+    </div>
+
+    <div class="row g-4 reveal" id="grid">
+      <div class="col-md-6 col-lg-4 pcol" data-cat="tablets"><div class="pcard"><div class="ico" style="background:#0b5d4b"></div><h3 class="h5">Cardivex</h3><p class="text-muted mb-0">Amlodipine 5 mg. For high blood pressure.</p></div></div>
+      <div class="col-md-6 col-lg-4 pcol" data-cat="tablets"><div class="pcard"><div class="ico" style="background:#2b4fa3"></div><h3 class="h5">Glucomet</h3><p class="text-muted mb-0">Metformin 500 mg. For type 2 diabetes.</p></div></div>
+      <div class="col-md-6 col-lg-4 pcol" data-cat="syrups"><div class="pcard"><div class="ico" style="background:#b4560f"></div><h3 class="h5">Coffix</h3><p class="text-muted mb-0">Ambroxol 30 mg/5 ml. For productive cough.</p></div></div>
+      <div class="col-md-6 col-lg-4 pcol" data-cat="syrups"><div class="pcard"><div class="ico" style="background:#7a3b8f"></div><h3 class="h5">Digizyme</h3><p class="text-muted mb-0">Digestive enzyme syrup, 200 ml.</p></div></div>
+      <div class="col-md-6 col-lg-4 pcol" data-cat="supplements"><div class="pcard"><div class="ico" style="background:#1f7a8c"></div><h3 class="h5">Calcifit</h3><p class="text-muted mb-0">Calcium with vitamin D3 capsules.</p></div></div>
+      <div class="col-md-6 col-lg-4 pcol" data-cat="supplements"><div class="pcard"><div class="ico" style="background:#a63d40"></div><h3 class="h5">Neurovit</h3><p class="text-muted mb-0">Methylcobalamin 1500 mcg tablets.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- why us -->
+<section class="why py-5" id="why">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4 reveal"><h3 class="h5">Quality checked</h3><p>Every batch is tested in our own lab before it leaves the plant.</p></div>
+      <div class="col-md-4 reveal"><h3 class="h5">On-time supply</h3><p>Dispatch within 48 hours for stocked items, tracked to your door.</p></div>
+      <div class="col-md-4 reveal"><h3 class="h5">Fair pricing</h3><p>Direct from the manufacturer, so there is no extra margin in between.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="py-5" id="contact">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6 reveal">
+        <h2 class="fw-bold mb-3">Send us an enquiry</h2>
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label" for="cName">Name</label>
+            <input class="form-control" id="cName" required>
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="cEmail">Email</label>
+            <input type="email" class="form-control" id="cEmail" required>
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="cMsg">Message</label>
+            <textarea class="form-control" id="cMsg" rows="3" required></textarea>
+            <div class="invalid-feedback">Tell us what you need.</div>
+          </div>
+          <button class="btn btn-brand" type="submit">Send enquiry</button>
+          <div class="alert alert-success mt-3" id="thanks" style="display:none">Thanks, we will reply within one working day.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 text-center text-muted small">Aarogya Labs, Vadodara, Gujarat. Sample site for portfolio use.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
